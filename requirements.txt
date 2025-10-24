@@ -1,0 +1,6 @@
+opencv-python
+mediapipe
+gTTS
+pygame
+numpy
+Pillow
